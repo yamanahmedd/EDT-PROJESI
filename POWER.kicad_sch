@@ -6702,7 +6702,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_18x17.5"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 70.8152 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6724,7 +6724,7 @@
 				)
 			)
 		)
-		(property "Description" "MRA-050V102MK165-T/R"
+		(property "Description" "Samwha RD1H108M12025PH"
 			(at 69.85 40.64 0)
 			(hide yes)
 			(show_name no)

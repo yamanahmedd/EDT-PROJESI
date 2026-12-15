@@ -1,0 +1,11 @@
+PACKAGE 'terminalblock_phoenix_mkds-1_5-2-5_08_1x02_p5_08mm_horizontal'
+CLASS IC
+PINCOUNT 2
+PINORDER MAIN ,
+	Pin_1__1,
+	Pin_2__2
+FUNCTION MAIN MAIN ,
+	1,
+	2
+PACKAGEPROP VALUE 'DG127H-5.08-02P'
+END
