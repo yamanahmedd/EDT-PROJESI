@@ -1972,7 +1972,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nf"
+		(property "Value" "CL31B104KBCNNNC"
 			(at 100.711 83.7621 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2005,7 +2005,7 @@
 				)
 			)
 		)
-		(property "Description" "SAMSUNG CL31B104KBCNNNC"
+		(property "Description" "100nF 50V X7R 1206"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2269,7 +2269,7 @@
 				)
 			)
 		)
-		(property "Value" "100nf"
+		(property "Value" "CL31B104KBCNNNC"
 			(at 132.08 65.9708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2301,7 +2301,7 @@
 				)
 			)
 		)
-		(property "Description" "SAMSUNG CL31B104KBCNNNC"
+		(property "Description" "100nF 50V X7R 1206"
 			(at 132.08 69.85 0)
 			(hide yes)
 			(show_name no)

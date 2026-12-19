@@ -1432,7 +1432,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "RC1206JR-072K2L"
 			(at 147.32 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1443,7 +1443,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 148.082 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -1465,7 +1465,7 @@
 				)
 			)
 		)
-		(property "Description" "25121WJ0472T4E"
+		(property "Description" "2.2k %5 1/4W 1206"
 			(at 149.86 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -1515,7 +1515,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2,2k"
+		(property "Value" "RC1206JR-072K2L"
 			(at 147.32 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1526,7 +1526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 151.638 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -1548,7 +1548,7 @@
 				)
 			)
 		)
-		(property "Description" "25121WJ0222T4E"
+		(property "Description" "2.2k %5 1/4W 1206"
 			(at 149.86 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1597,7 +1597,7 @@
 				)
 			)
 		)
-		(property "Value" "2,2k"
+		(property "Value" "RC1206JR-072K2L"
 			(at 163.83 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1607,7 +1607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 163.83 123.952 90)
 			(hide yes)
 			(show_name no)
@@ -1629,7 +1629,7 @@
 				)
 			)
 		)
-		(property "Description" "25121WJ0222T4E"
+		(property "Description" "2.2k %5 1/4W 1206"
 			(at 163.83 125.73 0)
 			(hide yes)
 			(show_name no)

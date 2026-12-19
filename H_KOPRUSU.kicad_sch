@@ -1020,7 +1020,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54C"
+		(property "Value" "BAT54C,215"
 			(at 110.49 113.9768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1052,7 +1052,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode pair, common cathode"
+		(property "Description" "Schottky cift diyot, ortak katot, SOT-23"
 			(at 110.49 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -1182,7 +1182,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "RC1206JR-0710KL"
 			(at 178.308 79.9521 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1193,7 +1193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 176.53 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1215,7 +1215,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10k %5 1/4W 1206"
 			(at 176.53 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1342,7 +1342,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "RC1206JR-0710KL"
 			(at 112.268 128.2121 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1353,7 +1353,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 110.49 127 0)
 			(hide yes)
 			(show_name no)
@@ -1375,7 +1375,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10k %5 1/4W 1206"
 			(at 110.49 127 0)
 			(hide yes)
 			(show_name no)
@@ -1423,7 +1423,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54C"
+		(property "Value" "BAT54C,215"
 			(at 186.69 113.9768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1455,7 +1455,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode pair, common cathode"
+		(property "Description" "Schottky cift diyot, ortak katot, SOT-23"
 			(at 186.69 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -1507,7 +1507,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "RC1206JR-0710KL"
 			(at 113.538 85.0321 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1518,7 +1518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 111.76 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1540,7 +1540,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10k %5 1/4W 1206"
 			(at 111.76 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1823,7 +1823,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "RC1206JR-0710KL"
 			(at 188.468 129.4821 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1834,7 +1834,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 186.69 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1856,7 +1856,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10k %5 1/4W 1206"
 			(at 186.69 128.27 0)
 			(hide yes)
 			(show_name no)

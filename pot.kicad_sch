@@ -1206,7 +1206,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF/50v"
+		(property "Value" "CL31B104KBCNNNC"
 			(at 72.39 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1239,7 +1239,7 @@
 				)
 			)
 		)
-		(property "Description" "BX1812104K3ANR"
+		(property "Description" "100nF 50V X7R 1206"
 			(at 68.58 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1288,7 +1288,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "RD1610NOA0X-PA1-137"
 			(at 55.88 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1321,7 +1321,7 @@
 				)
 			)
 		)
-		(property "Description" "RD1610NOA0X-PA1-137"
+		(property "Description" "10k lineer potansiyometre"
 			(at 58.42 100.33 0)
 			(hide yes)
 			(show_name no)

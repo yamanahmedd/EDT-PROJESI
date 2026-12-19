@@ -3731,7 +3731,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF/50V"
+		(property "Value" "CL31B104KBCNNNC"
 			(at 84.201 74.8721 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3742,7 +3742,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 80.3148 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3764,7 +3764,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R 1206"
 			(at 81.28 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3970,7 +3970,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DG127H-5.08-02P"
+		(property "Value" "DG127H-5.08-02P-14-00AH"
 			(at 48.7681 36.7721 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4003,7 +4003,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2 pin 5.08 mm vidali klemens"
 			(at 50.8 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4133,7 +4133,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse"
+		(property "Value" "SET1300"
 			(at 60.96 27.9978 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,7 +4165,7 @@
 				)
 			)
 		)
-		(property "Description" "SET1300"
+		(property "Description" "3A 250V gecikmeli SMD sigorta (6125)"
 			(at 60.96 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4397,7 +4397,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nf/50v"
+		(property "Value" "CL31B104KBCNNNC"
 			(at 83.4391 35.5021 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4408,7 +4408,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 87.3252 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4430,7 +4430,7 @@
 				)
 			)
 		)
-		(property "Description" "BX1812104K3ANR"
+		(property "Description" "100nF 50V X7R 1206"
 			(at 86.36 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -4479,7 +4479,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf/16V"
+		(property "Value" "CL31B475KBHNNNE"
 			(at 121.031 75.2531 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +4490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-6032-28_Kemet-C_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 119.0752 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4512,7 +4512,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "4.7uF 50V X7R 1206"
 			(at 118.11 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4644,7 +4644,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF/50V"
+		(property "Value" "CL31B475KBHNNNE"
 			(at 72.0091 74.8721 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4655,7 +4655,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 73.9648 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4677,7 +4677,7 @@
 				)
 			)
 		)
-		(property "Description" "CL32B475KBJNNNE"
+		(property "Description" "4.7uF 50V X7R 1206"
 			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4727,7 +4727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1000uF/50v"
+		(property "Value" "PKR1-050V102MH250-T/A5.0"
 			(at 94.361 35.5021 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4760,7 +4760,7 @@
 				)
 			)
 		)
-		(property "Description" "Samwha RD1H108M12025PH"
+		(property "Description" "1000uF 50V 12.5x25 radyal"
 			(at 91.44 34.29 0)
 			(hide yes)
 			(show_name no)

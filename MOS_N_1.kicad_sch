@@ -1716,7 +1716,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "RC1206JR-074K7L"
 			(at 125.73 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1727,7 +1727,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 124.968 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -1749,7 +1749,7 @@
 				)
 			)
 		)
-		(property "Description" "25121WJ0472T4E"
+		(property "Description" "4.7k %5 1/4W 1206"
 			(at 123.19 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -1807,7 +1807,7 @@
 				)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "RC1206JR-0710RL"
 			(at 146.05 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1817,7 +1817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 146.05 104.648 90)
 			(hide yes)
 			(show_name no)
@@ -1839,7 +1839,7 @@
 				)
 			)
 		)
-		(property "Description" "AS12WJK0100T4E"
+		(property "Description" "10R %5 1/4W 1206"
 			(at 146.05 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1886,7 +1886,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "RC1206JR-0710KL"
 			(at 153.67 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1896,7 +1896,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 149.352 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -1918,7 +1918,7 @@
 				)
 			)
 		)
-		(property "Description" "25121WJ0103T4E"
+		(property "Description" "10k %5 1/4W 1206"
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2082,7 +2082,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "700V CoolMOS P7 Power Transistor"
+		(property "Description" "33A 100V N-kanal MOSFET, TO-220"
 			(at 160.528 116.459 0)
 			(hide yes)
 			(show_name no)
@@ -2134,7 +2134,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BCP53"
+		(property "Value" "BCP53-16,115"
 			(at 143.51 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2170,7 +2170,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "1A Ic, 80V Vce, PNP Medium Power Transistor, SOT-223"
+		(property "Description" "1A 80V PNP, SOT-223"
 			(at 138.43 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2315,7 +2315,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "RC1206JR-072K2L"
 			(at 111.76 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2325,7 +2325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 111.76 107.442 90)
 			(hide yes)
 			(show_name no)
@@ -2347,7 +2347,7 @@
 				)
 			)
 		)
-		(property "Description" "25121WJ0222T4E"
+		(property "Description" "2.2k %5 1/4W 1206"
 			(at 111.76 109.22 0)
 			(hide yes)
 			(show_name no)
