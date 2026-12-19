@@ -1124,7 +1124,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 125.73) (xy 157.48 125.73)
+			(xy 160.02 125.73) (xy 157.48 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1174,7 +1174,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 125.73) (xy 193.04 125.73)
+			(xy 167.64 125.73) (xy 171.45 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1208,7 +1208,7 @@
 	)
 	(hierarchical_label "GATE"
 		(shape input)
-		(at 193.04 125.73 0)
+		(at 171.45 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1576,7 +1576,7 @@
 	)
 	(symbol
 		(lib_id "0_Personal:R")
-		(at 166.37 125.73 90)
+		(at 163.83 125.73 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -1588,7 +1588,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8c13ab6-599f-4674-9a03-a85687eec913")
 		(property "Reference" "R9"
-			(at 166.37 119.38 90)
+			(at 163.83 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1598,7 +1598,7 @@
 			)
 		)
 		(property "Value" "2,2k"
-			(at 166.37 121.92 90)
+			(at 163.83 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1608,7 +1608,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 166.37 123.952 90)
+			(at 163.83 123.952 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1619,7 +1619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 125.73 0)
+			(at 163.83 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1630,7 +1630,7 @@
 			)
 		)
 		(property "Description" "25121WJ0222T4E"
-			(at 166.37 125.73 0)
+			(at 163.83 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
