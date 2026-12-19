@@ -1354,7 +1354,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 125.73 108.585 0)
 			(hide yes)
 			(show_name no)
@@ -1829,5 +1829,219 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "0_Personal:R")
+		(at 25.4 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7f1c83c-38d0-414d-b24d-bee7a6d54db8")
+		(property "Reference" "JP15"
+			(at 27.18 227.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RC1206JR-070RL"
+			(at 27.18 229.79999999999998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EDT_kopru:Kopru_0R_1206"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0R kopru (tek kat atlama) 1206"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "555d9f85-d497-4a3e-ac54-f1d97e24c2bb")
+		)
+		(pin "2"
+			(uuid "e6dc774d-f9c2-40ed-a8a7-b0b01fc10b2b")
+		)
+		(instances
+			(project "Yaman_Dc_fircasiz_motor_surucu"
+				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/cf7567dd-91e6-413d-aa2d-0a3f0dad8b32"
+					(reference "JP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "D6_A"
+		(at 25.4 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45491fd1-0968-416c-bd87-40c631963f4b")
+	)
+	(label "D6_A"
+		(at 25.4 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00faa5c2-090b-4c4a-a064-1de839eb197b")
+	)
+	(label "D6_A"
+		(at 149.86 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf1c3a8e-e0bf-43c4-bcd0-fefbfa8cc0d8")
+	)
+	(symbol
+		(lib_id "0_Personal:R")
+		(at 38.1 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9106da1f-86c3-4ba6-86ee-7163114dc60b")
+		(property "Reference" "JP16"
+			(at 39.88 227.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RC1206JR-070RL"
+			(at 39.88 229.79999999999998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EDT_kopru:Kopru_0R_1206"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0R kopru (tek kat atlama) 1206"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8275cb9b-d08f-4ff6-90f6-0bfcae087a38")
+		)
+		(pin "2"
+			(uuid "d2460ad5-65c1-4f59-b562-2549024d961c")
+		)
+		(instances
+			(project "Yaman_Dc_fircasiz_motor_surucu"
+				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/cf7567dd-91e6-413d-aa2d-0a3f0dad8b32"
+					(reference "JP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "D6_A"
+		(at 38.1 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fddba317-a5b3-4b28-8fc2-f06dae937a93")
+	)
+	(label "D6_A"
+		(at 38.1 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06c269b8-b5e2-48e9-a9b2-16efd4be3986")
 	)
 )

@@ -14,8 +14,13 @@
    (condition "A.intersectsCourtyard('U1') && B.intersectsCourtyard('U1')")
    (constraint clearance (min 0.2mm)))
 
+# Islemci cevresi (ISLEMCI_BOLGE kural alani, courtyard + 2 mm): bacak cikislari icin 0.25 mm aralik
+(rule "islemci_bolgesi"
+   (condition "A.intersectsArea('ISLEMCI_BOLGE') && B.intersectsArea('ISLEMCI_BOLGE')")
+   (constraint clearance (min 0.25mm)))
+
 (rule "islemci_ince_yol"
-   (condition "A.Type == 'Track' && A.intersectsCourtyard('U1')")
+   (condition "A.Type == 'Track' && A.intersectsArea('ISLEMCI_BOLGE')")
    (constraint track_width (min 0.3mm)))
 
 (rule "gnd_dolgu_aralik"

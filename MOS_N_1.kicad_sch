@@ -2057,7 +2057,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 165.608 118.364 0)
 			(hide yes)
 			(show_name no)

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EDT_kopru")(type "KiCad")(uri "${KIPRJMOD}/EDT_kopru.pretty")(options "")(descr "Tek kat 0R kopruler"))
+)
