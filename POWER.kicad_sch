@@ -3062,22 +3062,10 @@
 		(uuid "0cfd3989-87c7-49d4-91d8-029d5d59cd42")
 	)
 	(junction
-		(at 193.04 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "102f8c75-00ee-4c6b-8500-1a8c25772423")
-	)
-	(junction
 		(at 246.38 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16cddb22-2b03-4513-815e-93a9bcb67e1a")
-	)
-	(junction
-		(at 187.96 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "190a4bbb-d959-4148-886d-e722df767ce4")
 	)
 	(junction
 		(at 81.28 46.99)
@@ -3098,12 +3086,6 @@
 		(uuid "2f43a17a-4ad8-4a02-81b8-5bd822d51418")
 	)
 	(junction
-		(at 123.19 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b58122c-8cb0-482e-8772-d2defb141a50")
-	)
-	(junction
 		(at 63.5 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3114,18 +3096,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8af4d48b-c761-48bd-aaef-7a8de7624505")
-	)
-	(junction
-		(at 203.2 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a609b092-0365-47ac-b180-ca3245801a11")
-	)
-	(junction
-		(at 168.91 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7395edb-3f13-4ccc-b70e-191dc9557ddb")
 	)
 	(junction
 		(at 105.41 76.2)
@@ -3140,12 +3110,6 @@
 		(uuid "ba1058c8-b9e7-475b-a0d8-66cd0ae48c50")
 	)
 	(junction
-		(at 187.96 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c7975024-be40-4856-9815-4331587346b3")
-	)
-	(junction
 		(at 63.5 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3156,12 +3120,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f224aecd-1352-4f9c-8700-56722fffe720")
-	)
-	(junction
-		(at 133.35 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fccab7c5-cfce-416b-93a1-88e9962f16da")
 	)
 	(wire
 		(pts
@@ -3235,16 +3193,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 76.2) (xy 215.9 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a8af8df-b496-43a7-81b8-26dbb52824fd")
-	)
-	(wire
-		(pts
 			(xy 105.41 76.2) (xy 123.19 76.2)
 		)
 		(stroke
@@ -3292,36 +3240,6 @@
 			(type default)
 		)
 		(uuid "2c75b27f-4720-4c57-8ac3-57b5a96d83b8")
-	)
-	(wire
-		(pts
-			(xy 133.35 81.28) (xy 133.35 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d64dc0b-7302-494e-9339-37b1d0de2ee2")
-	)
-	(wire
-		(pts
-			(xy 149.86 91.44) (xy 149.86 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e228a95-a281-4f57-bc22-c13ab6131d2e")
-	)
-	(wire
-		(pts
-			(xy 187.96 76.2) (xy 187.96 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32c581d2-bf62-468e-afff-f56d816b6435")
 	)
 	(wire
 		(pts
@@ -3375,16 +3293,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 100.33) (xy 168.91 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45a8988d-be94-40e8-b22d-4a1c08724ee3")
-	)
-	(wire
-		(pts
 			(xy 22.86 76.2) (xy 44.45 76.2)
 		)
 		(stroke
@@ -3405,46 +3313,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 76.2) (xy 187.96 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "535f29bf-9c6d-43b8-8658-b1e8d1f05645")
-	)
-	(wire
-		(pts
-			(xy 137.16 76.2) (xy 133.35 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66444052-5ea8-4dc3-894e-0a0fbe9ebb53")
-	)
-	(wire
-		(pts
-			(xy 193.04 64.77) (xy 193.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c4922c3-be87-4965-964b-43ae303a6857")
-	)
-	(wire
-		(pts
-			(xy 168.91 81.28) (xy 177.8 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "784190a3-f66a-4075-98da-63da89080a72")
-	)
-	(wire
-		(pts
 			(xy 123.19 86.36) (xy 123.19 83.82)
 		)
 		(stroke
@@ -3462,36 +3330,6 @@
 			(type default)
 		)
 		(uuid "7e28b70b-d2f7-47dc-988e-2f131d9eb3f4")
-	)
-	(wire
-		(pts
-			(xy 162.56 86.36) (xy 187.96 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80d90198-fd11-4580-b5cd-e7ee8ded42b3")
-	)
-	(wire
-		(pts
-			(xy 162.56 76.2) (xy 168.91 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "833e6ff1-41e8-42cd-9900-7757f642e3da")
-	)
-	(wire
-		(pts
-			(xy 187.96 85.09) (xy 187.96 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c051d96-6d10-422e-b014-170e5e941b36")
 	)
 	(wire
 		(pts
@@ -3535,26 +3373,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 81.28) (xy 177.8 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b518f8e4-dd78-46ce-8bf6-5c7294d12b6a")
-	)
-	(wire
-		(pts
-			(xy 193.04 76.2) (xy 203.2 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b54821a2-199c-4017-959b-08e402a9c394")
-	)
-	(wire
-		(pts
 			(xy 52.07 36.83) (xy 55.88 36.83)
 		)
 		(stroke
@@ -3572,36 +3390,6 @@
 			(type default)
 		)
 		(uuid "b919533d-1cdc-4a1d-8408-9f26ee9f4f10")
-	)
-	(wire
-		(pts
-			(xy 168.91 81.28) (xy 168.91 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb41f6e9-4d0c-4cc9-bc2d-abf52264be9b")
-	)
-	(wire
-		(pts
-			(xy 133.35 76.2) (xy 123.19 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd7f3d9f-80e0-4d86-9734-6159ec751ac4")
-	)
-	(wire
-		(pts
-			(xy 187.96 93.98) (xy 187.96 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c269f06f-f4a1-4530-a58b-7966df92d555")
 	)
 	(wire
 		(pts
@@ -3625,16 +3413,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 76.2) (xy 193.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d468f297-2b3e-40d2-9a0c-51e085abb27e")
-	)
-	(wire
-		(pts
 			(xy 55.88 36.83) (xy 63.5 36.83)
 		)
 		(stroke
@@ -3642,16 +3420,6 @@
 			(type default)
 		)
 		(uuid "d9449033-cf77-4f73-b33f-27ccdb898d44")
-	)
-	(wire
-		(pts
-			(xy 203.2 83.82) (xy 203.2 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da80cf0b-dca2-4e12-bcb4-9af18cc019e8")
 	)
 	(wire
 		(pts
@@ -3672,26 +3440,6 @@
 			(type default)
 		)
 		(uuid "e1e0545a-bf7a-4cab-a806-9b5d4b685bd4")
-	)
-	(wire
-		(pts
-			(xy 137.16 81.28) (xy 133.35 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6b4640e-4c32-442a-976d-ff34a52b079d")
-	)
-	(wire
-		(pts
-			(xy 162.56 81.28) (xy 168.91 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7c74142-bd10-4309-9e56-7d7cdc6a264b")
 	)
 	(wire
 		(pts
@@ -3722,16 +3470,6 @@
 			(justify right bottom)
 		)
 		(uuid "b019925c-d56b-4c6e-ab9a-4d654a2378f7")
-	)
-	(label "+5V"
-		(at 193.04 69.85 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dbc82837-7a63-40fe-a8d1-244effc22385")
 	)
 	(global_label "vcc"
 		(shape input)
@@ -3939,84 +3677,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 168.91 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c5ac709-5751-40a6-9d19-4be876c95b25")
-		(property "Reference" "#PWR011"
-			(at 168.91 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 168.91 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 168.91 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6640f980-1d9f-462e-8eca-f50ef0f9e1c4")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 123.19 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -4174,407 +3834,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 203.2 80.01 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30296d4b-04d9-460a-9ce6-308cbbd92dd5")
-		(property "Reference" "C7"
-			(at 209.55 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF/16V"
-			(at 214.63 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 202.2348 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CL32A226KOJNNNE"
-			(at 203.2 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e0a771e-2f9c-41ef-969a-c4b1acdabc36")
-		)
-		(pin "2"
-			(uuid "2caec54b-3b35-42db-a25f-110673b95c1a")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 193.04 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35dba0dd-8d5d-427a-b84f-a5810301be44")
-		(property "Reference" "#FLG03"
-			(at 193.04 62.865 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 193.04 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 193.04 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d29c8bb-ba35-44f9-84d2-fbb230d265df")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 168.91 96.52 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35f81a02-6929-499d-8cc5-bfdc4c835ce5")
-		(property "Reference" "D4"
-			(at 171.45 94.9324 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SS26-E3/52T"
-			(at 171.45 97.4724 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMB_Handsoldering"
-			(at 168.91 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 168.91 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5a89cb3-8c33-4659-bbdc-723fb5482968")
-		)
-		(pin "2"
-			(uuid "8648ca21-785d-4b3c-8fde-91af6542948d")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 187.96 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "362b98a2-874a-4e7c-821f-3a23c5d6db5b")
-		(property "Reference" "R3"
-			(at 190.5 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 190.5 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 186.182 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25121WJ0103T4E"
-			(at 187.96 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ede4a8f4-866a-494c-ab3e-26951be12dce")
-		)
-		(pin "2"
-			(uuid "2a9264af-4249-4224-98ee-8559a56b2ba0")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 187.96 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c43d407-0aec-4c67-97c4-82d499f1cc2d")
-		(property "Reference" "#PWR012"
-			(at 187.96 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f7d3da5-912c-40d8-91f2-722da3f55acc")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 123.19 80.01 180)
 		(unit 1)
 		(body_style 1)
@@ -4650,257 +3909,6 @@
 			(project "Yaman_Dc_fircasiz_motor_surucu"
 				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 181.61 76.2 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "59ba0d90-f6fc-488b-8830-e7c130637cef")
-		(property "Reference" "L1"
-			(at 181.61 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22uH"
-			(at 181.61 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_12x12mm_H8mm"
-			(at 181.61 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn.ozdisan.com/public/product/assets/SRI1207-220M_Ozdisan.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline%3B%20filename%3D%22SRI1207-220M_Ozdisan.pdf%22"
-			(at 181.61 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SRI1207-220M"
-			(at 181.61 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9d75c7f7-49b9-48eb-b7f7-27fed0ffd245")
-		)
-		(pin "1"
-			(uuid "7c680c61-3739-4213-9fa0-b1587e92c01f")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Switching:LMR16006YQ")
-		(at 149.86 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "676dc685-7067-441f-9fb0-826610819f0d")
-		(property "Reference" "U2"
-			(at 149.86 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LMR14206XMKX/NOPB"
-			(at 149.86 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
-			(at 149.86 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf"
-			(at 139.7 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a3d3e974-ddb2-439c-a359-803001d9c258")
-		)
-		(pin "2"
-			(uuid "e7b61062-5d8c-493c-850f-f8fca454e197")
-		)
-		(pin "4"
-			(uuid "498f824e-3164-421c-a67f-c2cb22f85fa8")
-		)
-		(pin "5"
-			(uuid "7b5e2d98-3ac6-4843-9e7b-b177aeb8952c")
-		)
-		(pin "3"
-			(uuid "d4170762-661a-4bf3-9548-3e115a4c3542")
-		)
-		(pin "6"
-			(uuid "15e6001d-3876-4d23-b7b4-faf15a29a9b0")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 203.2 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6c1ac964-a99a-4a1b-a1ba-64f10b4a8229")
-		(property "Reference" "#PWR014"
-			(at 203.2 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 203.2 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a8e3b718-22af-43cd-b0d4-1f9baa8fca11")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5224,84 +4232,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 149.86 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "85f14c58-c346-4084-b220-0315a5d1145d")
-		(property "Reference" "#PWR010"
-			(at 149.86 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 149.86 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 149.86 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5d65836c-bbdc-4aae-94dc-7b8d2c1c62df")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Fuse")
 		(at 48.26 36.83 90)
 		(unit 1)
@@ -5376,170 +4306,6 @@
 			(project "Yaman_Dc_fircasiz_motor_surucu"
 				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
 					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Personal:C_Small")
-		(at 168.91 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9048b3b7-4cf1-4dfd-b7c2-18dadc396fc3")
-		(property "Reference" "C6"
-			(at 171.45 77.4762 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF/16V"
-			(at 171.45 80.0162 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
-			(at 168.91 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "BX1812104K3AN"
-			(at 168.91 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "75b80290-dec1-4e51-b45b-44fa935d6aec")
-		)
-		(pin "1"
-			(uuid "24793fc5-b937-4665-a1bc-7cf01812a50e")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 187.96 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "917211ea-fecf-4117-bd24-2934111fbd10")
-		(property "Reference" "R2"
-			(at 190.5 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.6k"
-			(at 190.5 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 186.182 81.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25121WF5602T4E"
-			(at 187.96 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9ccc9dd-0ab5-470b-af03-d9340659003a")
-		)
-		(pin "2"
-			(uuid "3358a9d9-a1d4-43f4-b7fa-72f0de977ff1")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/e91d96ae-60ed-4a6f-bc5b-c0117f402861"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -5911,7 +4677,7 @@
 				)
 			)
 		)
-		(property "Value" "LM1117RS-3.3-HTC"
+		(property "Value" "TPL820F33-ST4R"
 			(at 223.52 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5921,7 +4687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 223.52 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5932,7 +4698,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn.ozdisan.com/public/product/assets/LM1117-HTC.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline%3B%20filename%3D%22LM1117-HTC.pdf%22"
+		(property "Datasheet" "https://www.3peakic.com.cn/"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6311,5 +5077,15 @@
 			(type default)
 		)
 		(uuid "1e632441-a739-4a08-a7e3-57be0bb46480")
+	)
+	(wire
+		(pts
+			(xy 123.19 76.2) (xy 215.9 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0095b6e3-f387-4cb3-8f95-2e65ca697609")
 	)
 )

@@ -577,7 +577,7 @@
 				(justify right)
 			)
 		)
-		(pin "PA10" input
+		(pin "PA11" input
 			(at 175.26 90.17 0)
 			(uuid "c75a3a07-9e37-4f5e-9c8b-7486dacdd147")
 			(effects

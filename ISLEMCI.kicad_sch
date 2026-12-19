@@ -1297,7 +1297,7 @@
 		(uuid "01fac3ff-9d58-4e3f-a30b-cfbdfc0f43d5")
 	)
 	(no_connect
-		(at 161.29 101.6)
+		(at 161.29 104.14)
 		(uuid "3eb32c1b-1c0c-4339-9f35-05dfece40eed")
 	)
 	(no_connect
@@ -1506,9 +1506,9 @@
 		)
 		(uuid "235e8681-224a-4a48-9313-672aa4c9ee34")
 	)
-	(hierarchical_label "PA10"
+	(hierarchical_label "PA11"
 		(shape input)
-		(at 161.29 104.14 0)
+		(at 161.29 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
