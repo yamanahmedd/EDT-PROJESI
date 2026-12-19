@@ -147,7 +147,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 55.88) (xy 123.19 55.88)
+			(xy 106.68 53.34) (xy 123.19 53.34)
 		)
 		(stroke
 			(width 0)
@@ -157,7 +157,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 68.58) (xy 175.26 68.58)
+			(xy 151.13 69.85) (xy 156.21 69.85)
 		)
 		(stroke
 			(width 0)
@@ -167,27 +167,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 66.04) (xy 182.88 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28f88182-19bf-4164-b6b5-fe51d226b457")
-	)
-	(wire
-		(pts
-			(xy 186.69 71.12) (xy 186.69 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "346b9b56-b972-4ffd-846a-bb943dbe7796")
-	)
-	(wire
-		(pts
-			(xy 175.26 78.74) (xy 187.96 78.74)
+			(xy 151.13 78.74) (xy 156.21 78.74)
 		)
 		(stroke
 			(width 0)
@@ -197,7 +177,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 60.96) (xy 182.88 60.96)
+			(xy 151.13 66.04) (xy 156.21 66.04)
 		)
 		(stroke
 			(width 0)
@@ -207,27 +187,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 83.82) (xy 182.88 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "779450df-8070-42e5-becd-c6f6bc889cd3")
-	)
-	(wire
-		(pts
-			(xy 187.96 66.04) (xy 182.88 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f282b2d-4304-479a-8913-80c220b4e253")
-	)
-	(wire
-		(pts
-			(xy 111.76 106.68) (xy 123.19 106.68)
+			(xy 111.76 87.63) (xy 123.19 87.63)
 		)
 		(stroke
 			(width 0)
@@ -237,7 +197,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 95.25) (xy 123.19 95.25)
+			(xy 111.76 76.2) (xy 123.19 76.2)
 		)
 		(stroke
 			(width 0)
@@ -247,7 +207,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 90.17) (xy 182.88 90.17)
+			(xy 151.13 83.82) (xy 156.21 83.82)
 		)
 		(stroke
 			(width 0)
@@ -257,7 +217,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 83.82) (xy 123.19 83.82)
+			(xy 111.76 64.77) (xy 123.19 64.77)
 		)
 		(stroke
 			(width 0)
@@ -265,29 +225,9 @@
 		)
 		(uuid "b7584756-3aa9-4948-a52d-b56561f1439f")
 	)
-	(wire
-		(pts
-			(xy 186.69 71.12) (xy 187.96 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdf43a2a-0798-475b-a74b-ab2ae5037dfb")
-	)
-	(wire
-		(pts
-			(xy 182.88 83.82) (xy 182.88 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd09434c-dd95-4dd3-b5b4-f6a433aa20b1")
-	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 106.68 55.88 90)
+		(at 106.68 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -298,7 +238,7 @@
 		(fields_autoplaced yes)
 		(uuid "98b02031-7aa3-4112-afec-c4da74dc83a7")
 		(property "Reference" "#PWR01"
-			(at 110.49 55.88 0)
+			(at 110.49 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -309,7 +249,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 102.87 55.8799 90)
+			(at 102.87 53.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -320,7 +260,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 55.88 0)
+			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -331,7 +271,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 55.88 0)
+			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -342,7 +282,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 106.68 55.88 0)
+			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -365,7 +305,7 @@
 		)
 	)
 	(sheet
-		(at 187.96 63.5)
+		(at 156.21 63.5)
 		(size 35.56 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -381,7 +321,7 @@
 		)
 		(uuid "36b44fcd-2dd9-4317-8e2b-a8e3654422a9")
 		(property "Sheetname" "H_KOPRUSU"
-			(at 187.96 62.7884 0)
+			(at 156.21 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -392,7 +332,7 @@
 			)
 		)
 		(property "Sheetfile" "H_KOPRUSU.kicad_sch"
-			(at 187.96 88.2146 0)
+			(at 156.21 88.2146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -404,7 +344,7 @@
 			)
 		)
 		(pin "MCU_GERI_AKTIF" input
-			(at 187.96 66.04 180)
+			(at 156.21 66.04 180)
 			(uuid "f05fc4fe-c2e8-4a02-8ee0-9a1def24040b")
 			(effects
 				(font
@@ -414,7 +354,7 @@
 			)
 		)
 		(pin "MCU_PWM_ILERI" input
-			(at 187.96 71.12 180)
+			(at 156.21 69.85 180)
 			(uuid "cbb78c92-142f-43ce-b02e-4a157572a959")
 			(effects
 				(font
@@ -424,7 +364,7 @@
 			)
 		)
 		(pin "MCU_ILERI_AKTIF" input
-			(at 187.96 78.74 180)
+			(at 156.21 78.74 180)
 			(uuid "b4560c77-36ac-47cd-9553-e72edd792439")
 			(effects
 				(font
@@ -434,7 +374,7 @@
 			)
 		)
 		(pin "MCU_PWM_GERI" input
-			(at 187.96 83.82 180)
+			(at 156.21 83.82 180)
 			(uuid "bda162a8-cbf4-455f-adff-9b3659a40b11")
 			(effects
 				(font
@@ -452,7 +392,7 @@
 		)
 	)
 	(sheet
-		(at 93.98 101.6)
+		(at 93.98 82.55)
 		(size 17.78 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -468,7 +408,7 @@
 		)
 		(uuid "546956c3-efee-4f8d-866a-2adbe6a2064c")
 		(property "Sheetname" "pot"
-			(at 93.98 100.8884 0)
+			(at 93.98 81.8384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -479,7 +419,7 @@
 			)
 		)
 		(property "Sheetfile" "pot.kicad_sch"
-			(at 93.98 109.8046 0)
+			(at 93.98 90.7546 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -491,7 +431,7 @@
 			)
 		)
 		(pin "pot_pin" input
-			(at 111.76 106.68 0)
+			(at 111.76 87.63 0)
 			(uuid "d4794443-ff74-426e-9a3c-a1a31b6f751d")
 			(effects
 				(font
@@ -510,7 +450,7 @@
 	)
 	(sheet
 		(at 123.19 48.26)
-		(size 52.07 93.98)
+		(size 27.94 45.72)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -536,7 +476,7 @@
 			)
 		)
 		(property "Sheetfile" "ISLEMCI.kicad_sch"
-			(at 123.19 142.8246 0)
+			(at 123.19 94.5646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -548,7 +488,7 @@
 			)
 		)
 		(pin "PB7" input
-			(at 123.19 95.25 180)
+			(at 123.19 76.2 180)
 			(uuid "c6924071-8f89-4a21-91ff-1ab2d74a9d47")
 			(effects
 				(font
@@ -558,7 +498,7 @@
 			)
 		)
 		(pin "PA6" input
-			(at 175.26 60.96 0)
+			(at 151.13 66.04 0)
 			(uuid "0f17c737-84a2-4ce0-8a65-68cea80f25cb")
 			(effects
 				(font
@@ -568,7 +508,7 @@
 			)
 		)
 		(pin "PA4" input
-			(at 175.26 78.74 0)
+			(at 151.13 78.74 0)
 			(uuid "862f8d5b-ff8d-4954-90a4-8840ed87eb05")
 			(effects
 				(font
@@ -578,7 +518,7 @@
 			)
 		)
 		(pin "PA11" input
-			(at 175.26 90.17 0)
+			(at 151.13 83.82 0)
 			(uuid "c75a3a07-9e37-4f5e-9c8b-7486dacdd147")
 			(effects
 				(font
@@ -588,7 +528,7 @@
 			)
 		)
 		(pin "PA8" input
-			(at 175.26 68.58 0)
+			(at 151.13 69.85 0)
 			(uuid "359538cd-eecd-41d9-b2ca-a60d1707b93a")
 			(effects
 				(font
@@ -598,7 +538,7 @@
 			)
 		)
 		(pin "PA1" input
-			(at 123.19 106.68 180)
+			(at 123.19 87.63 180)
 			(uuid "3d002982-5b3e-47be-aea8-ce67eb0253f0")
 			(effects
 				(font
@@ -608,7 +548,7 @@
 			)
 		)
 		(pin "PA3" input
-			(at 123.19 83.82 180)
+			(at 123.19 64.77 180)
 			(uuid "0263e4b6-29b3-4cf6-9c7a-c330e5770adf")
 			(effects
 				(font
@@ -618,7 +558,7 @@
 			)
 		)
 		(pin "VDD" input
-			(at 123.19 55.88 180)
+			(at 123.19 53.34 180)
 			(uuid "be5fd579-d927-442e-a916-e4e51379bda1")
 			(effects
 				(font
@@ -636,7 +576,7 @@
 		)
 	)
 	(sheet
-		(at 93.98 90.17)
+		(at 93.98 71.12)
 		(size 17.78 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -652,7 +592,7 @@
 		)
 		(uuid "af80eebf-777d-4325-b313-2845ad7695f8")
 		(property "Sheetname" "geri"
-			(at 93.98 89.4584 0)
+			(at 93.98 70.4084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -663,7 +603,7 @@
 			)
 		)
 		(property "Sheetfile" "geri.kicad_sch"
-			(at 93.98 97.1046 0)
+			(at 93.98 78.0546 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -675,7 +615,7 @@
 			)
 		)
 		(pin "geri_button" input
-			(at 111.76 95.25 0)
+			(at 111.76 76.2 0)
 			(uuid "1fe75a01-30af-41cd-9702-3835b81a12d8")
 			(effects
 				(font
@@ -693,7 +633,7 @@
 		)
 	)
 	(sheet
-		(at 93.98 78.74)
+		(at 93.98 59.69)
 		(size 17.78 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -709,7 +649,7 @@
 		)
 		(uuid "d9625915-556a-4d1e-ad2b-afbafa04497c")
 		(property "Sheetname" "ileri"
-			(at 93.98 78.0284 0)
+			(at 93.98 58.9784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -720,7 +660,7 @@
 			)
 		)
 		(property "Sheetfile" "ileri.kicad_sch"
-			(at 93.98 86.9446 0)
+			(at 93.98 67.8946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -732,7 +672,7 @@
 			)
 		)
 		(pin "ileri_button" input
-			(at 111.76 83.82 0)
+			(at 111.76 64.77 0)
 			(uuid "91467ca4-65f5-464d-956d-25da239775f0")
 			(effects
 				(font
@@ -750,7 +690,7 @@
 		)
 	)
 	(sheet
-		(at 137.16 22.86)
+		(at 128.27 24.13)
 		(size 16.51 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -766,7 +706,7 @@
 		)
 		(uuid "e91d96ae-60ed-4a6f-bc5b-c0117f402861")
 		(property "Sheetname" "POWER"
-			(at 137.16 22.1484 0)
+			(at 128.27 23.4184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -777,7 +717,7 @@
 			)
 		)
 		(property "Sheetfile" "POWER.kicad_sch"
-			(at 137.16 39.9546 0)
+			(at 128.27 41.2246 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

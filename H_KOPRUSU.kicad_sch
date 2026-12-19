@@ -1008,27 +1008,26 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "08592b19-a3a7-4c29-9202-6f174efc8fca")
 		(property "Reference" "D10"
-			(at 111.125 120.65 0)
+			(at 110.49 111.5525 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "BAT54C"
-			(at 104.14 113.665 0)
+			(at 110.49 113.9768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -1106,7 +1105,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 137.16 0)
+			(at 186.69 136.2131 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1170,9 +1169,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "1907e70f-7c26-4f40-b060-c08f90d31410")
 		(property "Reference" "R64"
-			(at 179.07 77.47 0)
+			(at 178.308 77.5278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1183,7 +1183,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 179.07 80.01 0)
+			(at 178.308 79.9521 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1265,7 +1265,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 137.16 0)
+			(at 146.05 136.2131 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1329,9 +1329,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "216809f9-2a46-4353-847b-fab862285a1c")
 		(property "Reference" "R61"
-			(at 113.03 125.73 0)
+			(at 112.268 125.7878 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1342,7 +1343,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 113.03 128.27 0)
+			(at 112.268 128.2121 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1410,27 +1411,26 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "667082b5-98e4-4050-9d59-3af880eab569")
 		(property "Reference" "D11"
-			(at 187.325 120.65 0)
+			(at 186.69 111.5525 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "BAT54C"
-			(at 180.34 113.665 0)
+			(at 186.69 113.9768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -1494,9 +1494,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "6c90dc19-bb0f-4990-8889-20de5d7a6814")
 		(property "Reference" "R62"
-			(at 114.3 82.55 0)
+			(at 113.538 82.6078 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1507,7 +1508,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 114.3 85.09 0)
+			(at 113.538 85.0321 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1589,7 +1590,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 110.49 135.89 0)
+			(at 110.49 134.9431 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1667,7 +1668,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 92.71 0)
+			(at 111.76 91.7631 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1745,7 +1746,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 87.63 0)
+			(at 176.53 86.6831 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1809,9 +1810,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "f1583fcf-ca86-4e14-83e8-23314fc63a45")
 		(property "Reference" "R63"
-			(at 189.23 127 0)
+			(at 188.468 127.0578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1822,7 +1824,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 189.23 129.54 0)
+			(at 188.468 129.4821 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2118,6 +2120,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -2127,7 +2130,7 @@
 		)
 		(uuid "cf7567dd-91e6-413d-aa2d-0a3f0dad8b32")
 		(property "Sheetname" "MOS_P_2"
-			(at 168.91 71.12 0)
+			(at 157.48 71.6784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2194,6 +2197,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -2203,7 +2207,7 @@
 		)
 		(uuid "e4452712-7344-43e3-ad28-dd50c582a1df")
 		(property "Sheetname" "MOTOR"
-			(at 137.16 93.98 0)
+			(at 134.62 94.5384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

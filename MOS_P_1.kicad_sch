@@ -1037,7 +1037,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 113.03) (xy 110.49 113.03)
+			(xy 113.03 113.03) (xy 115.57 113.03)
 		)
 		(stroke
 			(width 0)
@@ -1137,16 +1137,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 113.03) (xy 123.19 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a801bb2a-ae6f-4691-9aeb-5f39949c74d8")
-	)
-	(wire
-		(pts
 			(xy 130.81 81.28) (xy 130.81 83.82)
 		)
 		(stroke
@@ -1211,7 +1201,7 @@
 	)
 	(hierarchical_label "GATE"
 		(shape input)
-		(at 95.25 113.03 180)
+		(at 113.03 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1592,7 +1582,7 @@
 	)
 	(symbol
 		(lib_id "0_Personal:R")
-		(at 114.3 113.03 270)
+		(at 119.38 113.03 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1603,7 +1593,7 @@
 		(fields_autoplaced yes)
 		(uuid "74b3c0d2-b520-4d25-a20f-3b94b62756c0")
 		(property "Reference" "R4"
-			(at 114.3 106.68 90)
+			(at 119.38 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1613,7 +1603,7 @@
 			)
 		)
 		(property "Value" "2,2k"
-			(at 114.3 109.22 90)
+			(at 119.38 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1623,7 +1613,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 114.3 111.252 90)
+			(at 119.38 111.252 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1634,7 +1624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 113.03 0)
+			(at 119.38 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1645,7 +1635,7 @@
 			)
 		)
 		(property "Description" "25121WJ0222T4E"
-			(at 114.3 113.03 0)
+			(at 119.38 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
