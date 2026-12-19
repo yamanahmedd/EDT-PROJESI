@@ -737,23 +737,13 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 95.25) (xy 135.89 95.25)
+			(xy 128.27 95.25) (xy 162.56 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "39808806-11b5-43f8-ada3-33e8d1850b13")
-	)
-	(wire
-		(pts
-			(xy 144.78 95.25) (xy 162.56 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "588fab6c-9e93-4a01-9297-91ac1cdc9d16")
 	)
 	(wire
 		(pts
@@ -764,16 +754,6 @@
 			(type default)
 		)
 		(uuid "6bca7b8d-f872-43ce-92e5-d1abc4bad6ea")
-	)
-	(wire
-		(pts
-			(xy 143.51 95.25) (xy 144.78 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "715248be-5b72-4806-98db-a9bf1aa9aa84")
 	)
 	(hierarchical_label "geri_button"
 		(shape input)
@@ -1104,15 +1084,5 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 143.51 95.25) (xy 135.89 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d0f6d28-d576-48fd-8cb4-8debd3fff2de")
 	)
 )

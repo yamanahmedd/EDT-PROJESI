@@ -1037,7 +1037,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 113.03) (xy 100.33 113.03)
+			(xy 95.25 113.03) (xy 110.49 113.03)
 		)
 		(stroke
 			(width 0)
@@ -1117,16 +1117,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 113.03) (xy 110.49 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b21eb35-b388-4faf-adfe-27bc6e494537")
-	)
-	(wire
-		(pts
 			(xy 130.81 91.44) (xy 130.81 97.79)
 		)
 		(stroke
@@ -1194,16 +1184,6 @@
 			(type default)
 		)
 		(uuid "ed243c02-ef64-453c-8191-4a3df7368c09")
-	)
-	(wire
-		(pts
-			(xy 100.33 113.03) (xy 107.95 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6e71f2d-810c-46eb-a842-b7a438211e6c")
 	)
 	(global_label "vcc"
 		(shape input)
