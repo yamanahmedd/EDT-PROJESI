@@ -157,7 +157,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 69.85) (xy 156.21 69.85)
+			(xy 151.13 69.85) (xy 160.02 69.85)
 		)
 		(stroke
 			(width 0)
@@ -167,7 +167,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 78.74) (xy 156.21 78.74)
+			(xy 151.13 78.74) (xy 160.02 78.74)
 		)
 		(stroke
 			(width 0)
@@ -177,7 +177,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 66.04) (xy 156.21 66.04)
+			(xy 151.13 66.04) (xy 160.02 66.04)
 		)
 		(stroke
 			(width 0)
@@ -207,7 +207,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 83.82) (xy 156.21 83.82)
+			(xy 151.13 83.82) (xy 160.02 83.82)
 		)
 		(stroke
 			(width 0)
@@ -305,7 +305,7 @@
 		)
 	)
 	(sheet
-		(at 156.21 63.5)
+		(at 160.02 63.5)
 		(size 35.56 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -321,7 +321,7 @@
 		)
 		(uuid "36b44fcd-2dd9-4317-8e2b-a8e3654422a9")
 		(property "Sheetname" "H_KOPRUSU"
-			(at 156.21 62.7884 0)
+			(at 160.02 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -332,7 +332,7 @@
 			)
 		)
 		(property "Sheetfile" "H_KOPRUSU.kicad_sch"
-			(at 156.21 88.2146 0)
+			(at 160.02 88.2146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -344,7 +344,7 @@
 			)
 		)
 		(pin "MCU_GERI_AKTIF" input
-			(at 156.21 66.04 180)
+			(at 160.02 66.04 180)
 			(uuid "f05fc4fe-c2e8-4a02-8ee0-9a1def24040b")
 			(effects
 				(font
@@ -354,7 +354,7 @@
 			)
 		)
 		(pin "MCU_PWM_ILERI" input
-			(at 156.21 69.85 180)
+			(at 160.02 69.85 180)
 			(uuid "cbb78c92-142f-43ce-b02e-4a157572a959")
 			(effects
 				(font
@@ -364,7 +364,7 @@
 			)
 		)
 		(pin "MCU_ILERI_AKTIF" input
-			(at 156.21 78.74 180)
+			(at 160.02 78.74 180)
 			(uuid "b4560c77-36ac-47cd-9553-e72edd792439")
 			(effects
 				(font
@@ -374,7 +374,7 @@
 			)
 		)
 		(pin "MCU_PWM_GERI" input
-			(at 156.21 83.82 180)
+			(at 160.02 83.82 180)
 			(uuid "bda162a8-cbf4-455f-adff-9b3659a40b11")
 			(effects
 				(font
@@ -690,8 +690,8 @@
 		)
 	)
 	(sheet
-		(at 128.27 24.13)
-		(size 16.51 16.51)
+		(at 128.27 33.02)
+		(size 16.51 8.89)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -706,7 +706,7 @@
 		)
 		(uuid "e91d96ae-60ed-4a6f-bc5b-c0117f402861")
 		(property "Sheetname" "POWER"
-			(at 128.27 23.4184 0)
+			(at 128.27 32.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -717,7 +717,7 @@
 			)
 		)
 		(property "Sheetfile" "POWER.kicad_sch"
-			(at 128.27 41.2246 0)
+			(at 128.27 42.4946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
