@@ -725,12 +725,6 @@
 		(color 0 0 0 0)
 		(uuid "67e69313-057d-4b43-8d71-f715b4acd957")
 	)
-	(junction
-		(at 154.94 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "84b26669-c0b9-4189-8257-c489e6e57968")
-	)
 	(wire
 		(pts
 			(xy 154.94 96.52) (xy 168.91 96.52)
@@ -740,16 +734,6 @@
 			(type default)
 		)
 		(uuid "6f66e8e1-926f-432f-afaf-3f5fab6d48aa")
-	)
-	(wire
-		(pts
-			(xy 154.94 110.49) (xy 154.94 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e2fa8bf-5dc3-49d1-b435-cf325a204333")
 	)
 	(wire
 		(pts
@@ -780,16 +764,6 @@
 			(type default)
 		)
 		(uuid "b8b8b78b-77b3-4421-bca5-225612943c64")
-	)
-	(wire
-		(pts
-			(xy 154.94 100.33) (xy 154.94 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7aca245-33c5-4463-a3ca-54759f88b461")
 	)
 	(wire
 		(pts
@@ -1050,166 +1024,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 154.94 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "38144129-3de9-44b6-b705-23fc53bb989e")
-		(property "Reference" "C15"
-			(at 158.75 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF/50V"
-			(at 158.75 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
-			(at 155.9052 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 154.94 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "48a4f179-199d-460e-9811-df76e6ecb84c")
-		)
-		(pin "2"
-			(uuid "243190ae-230f-4a78-a8a3-3fd83b8158c9")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/d9625915-556a-4d1e-ad2b-afbafa04497c"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 154.94 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4dfd00b0-1360-4e22-b633-cf29de2b9ae8")
-		(property "Reference" "#PWR048"
-			(at 154.94 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.75 0.75)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.94 114.2048 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.75 0.75)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.75 0.75)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.75 0.75)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.75 0.75)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "65a49d4b-cf74-488e-8be9-725dd30aefb5")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/d9625915-556a-4d1e-ad2b-afbafa04497c"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0_Personal:R")
 		(at 138.43 91.44 180)
 		(unit 1)
@@ -1291,84 +1105,14 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 149.86 96.52 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c9f813de-d1f2-4cf7-bd12-2819056571ab")
-		(property "Reference" "R43"
-			(at 149.86 90.17 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+	(wire
+		(pts
+			(xy 153.67 96.52) (xy 146.05 96.52)
 		)
-		(property "Value" "2.2k"
-			(at 149.86 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 149.86 94.742 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "25121WJ0222T4E"
-			(at 149.86 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bf042af3-dbaf-4811-81f3-a5b7cd841e97")
-		)
-		(pin "1"
-			(uuid "08283708-8377-4cb7-8e37-e4f738836692")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/d9625915-556a-4d1e-ad2b-afbafa04497c"
-					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "aa9aeab9-f6a2-4a85-bb13-d5a56c3027f1")
 	)
 )

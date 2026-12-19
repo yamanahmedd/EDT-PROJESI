@@ -1267,12 +1267,6 @@
 		(uuid "0b5bc96f-bebe-42ae-91fe-1443aadd9924")
 	)
 	(junction
-		(at 128.27 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14b0490f-67bd-4b35-81b6-c451861b37b4")
-	)
-	(junction
 		(at 123.19 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1289,24 +1283,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75aaa7e9-2e91-48c4-8cdc-b2593da2c742")
-	)
-	(junction
-		(at 95.25 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a0b796ed-2ce2-479f-9e7e-30aed1589473")
-	)
-	(junction
-		(at 102.87 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bacddfee-14d7-447e-a82b-e4d89803883b")
-	)
-	(junction
-		(at 128.27 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4bc8dc2-1309-4ee9-920a-cde05ea91be0")
 	)
 	(junction
 		(at 140.97 114.3)
@@ -1391,16 +1367,6 @@
 			(type default)
 		)
 		(uuid "355681f8-f57a-4fce-8923-04e2d74c3a2a")
-	)
-	(wire
-		(pts
-			(xy 130.81 119.38) (xy 128.27 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35bf86af-1b1e-46f2-ba77-76ef8da1b1b9")
 	)
 	(wire
 		(pts
@@ -1494,16 +1460,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 110.49) (xy 128.27 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95e7165b-f14b-4c22-b0cd-3fa343decff3")
-	)
-	(wire
-		(pts
 			(xy 133.35 96.52) (xy 133.35 102.87)
 		)
 		(stroke
@@ -1534,16 +1490,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 119.38) (xy 130.81 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e536268-3480-4700-a1e2-c59c45603bb7")
-	)
-	(wire
-		(pts
 			(xy 125.73 102.87) (xy 128.27 102.87)
 		)
 		(stroke
@@ -1571,16 +1517,6 @@
 			(type default)
 		)
 		(uuid "b9c937c8-16e4-47ad-be54-bdb2aef469ff")
-	)
-	(wire
-		(pts
-			(xy 95.25 106.68) (xy 95.25 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbdcae6c-47f7-4008-8ec8-0d2b7738bcaa")
 	)
 	(wire
 		(pts
@@ -1621,16 +1557,6 @@
 			(type default)
 		)
 		(uuid "ee1ea820-d067-4f3c-88a3-3f3f0b3b9704")
-	)
-	(wire
-		(pts
-			(xy 102.87 106.68) (xy 102.87 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee3ac100-bd1a-4907-bbc0-89b73d7303a4")
 	)
 	(wire
 		(pts
@@ -1708,87 +1634,6 @@
 			(justify left)
 		)
 		(uuid "c9655567-d976-4572-833c-032fa4b7fee8")
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 99.06 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0dc0a7a4-2a5f-4062-97e0-256a3e370e4b")
-		(property "Reference" "R33"
-			(at 96.52 100.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0ohm"
-			(at 96.52 102.87 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 99.06 108.458 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 99.06 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f5b5607f-2463-4623-bb2a-8189b7e33f4c")
-		)
-		(pin "1"
-			(uuid "eb384e8c-3917-48df-87d6-9eec17fe9685")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/4de54093-1413-404e-8a96-90c81b0dd1ba"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2789,88 +2634,6 @@
 			(project "Yaman_Dc_fircasiz_motor_surucu"
 				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/4de54093-1413-404e-8a96-90c81b0dd1ba"
 					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 130.81 114.3 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dd6fd221-8a29-4e2a-9e75-8a00b7327af1")
-		(property "Reference" "R30"
-			(at 133.35 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0ohm"
-			(at 133.35 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 132.588 114.3 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 130.81 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c674c90b-164c-468a-b9d3-85b1e0519a38")
-		)
-		(pin "1"
-			(uuid "44b4dabb-86b8-4e93-9b1f-6d4113ecf065")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/4de54093-1413-404e-8a96-90c81b0dd1ba"
-					(reference "R30")
 					(unit 1)
 				)
 			)

@@ -1017,22 +1017,10 @@
 		(uuid "b0014ae5-a999-43d1-9946-8032262122f6")
 	)
 	(junction
-		(at 171.45 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8ae085e-fa4d-4a3d-9eec-ad872d087a7d")
-	)
-	(junction
 		(at 149.86 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dca7eacf-ed86-425e-bc3d-aa72ea186a4b")
-	)
-	(junction
-		(at 179.07 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fb2f628f-0c21-4938-8402-fd6efa686144")
 	)
 	(wire
 		(pts
@@ -1093,16 +1081,6 @@
 			(type default)
 		)
 		(uuid "4a332dfa-5397-4eab-8546-f044dc9abb94")
-	)
-	(wire
-		(pts
-			(xy 179.07 120.65) (xy 179.07 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5043b17e-f4ff-4ae9-914a-e14f384445f9")
 	)
 	(wire
 		(pts
@@ -1173,16 +1151,6 @@
 			(type default)
 		)
 		(uuid "c50f076b-8caa-447b-af60-d5d6cf54e63e")
-	)
-	(wire
-		(pts
-			(xy 171.45 120.65) (xy 171.45 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb9957c4-b4fa-4fcb-9d09-6e1e0768f7e2")
 	)
 	(wire
 		(pts
@@ -1290,87 +1258,6 @@
 			(justify right)
 		)
 		(uuid "ebc8073c-7ca0-4799-a0a2-00e1ce2b8948")
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 175.26 120.65 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1dc5d27b-7de9-4cab-b773-8324d91fd12f")
-		(property "Reference" "R35"
-			(at 176.53 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0ohm"
-			(at 179.07 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 175.26 118.872 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 175.26 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "19b81097-bbc7-46d9-982c-41aa0a07b209")
-		)
-		(pin "1"
-			(uuid "4377bee8-6d31-42d6-806a-a69bc794f8bb")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/cf7567dd-91e6-413d-aa2d-0a3f0dad8b32"
-					(reference "R35")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1565,7 +1452,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4,7K"
+		(property "Value" "2.2k"
 			(at 147.32 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)

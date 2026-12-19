@@ -1014,22 +1014,10 @@
 		(uuid "5081f312-d735-4caa-ac04-043b2e10dacd")
 	)
 	(junction
-		(at 107.95 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a76a02e0-e6e3-4f82-aa2f-7e22ca2fcda4")
-	)
-	(junction
 		(at 130.81 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c605a015-f090-4408-9695-283a697b3a93")
-	)
-	(junction
-		(at 100.33 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d620de7c-eb6c-4420-8f22-94d8466b3f98")
 	)
 	(junction
 		(at 130.81 97.79)
@@ -1076,16 +1064,6 @@
 			(type default)
 		)
 		(uuid "3d428b0f-1278-41cc-a64a-34ddde21daa2")
-	)
-	(wire
-		(pts
-			(xy 100.33 110.49) (xy 100.33 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50f98fd2-6256-4020-a80d-5b8dad0edd37")
 	)
 	(wire
 		(pts
@@ -1216,16 +1194,6 @@
 			(type default)
 		)
 		(uuid "ed243c02-ef64-453c-8191-4a3df7368c09")
-	)
-	(wire
-		(pts
-			(xy 107.95 110.49) (xy 107.95 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3d1e5b7-82d1-48c4-b875-5b6b8f8fe35c")
 	)
 	(wire
 		(pts
@@ -1473,87 +1441,6 @@
 			(project "Yaman_Dc_fircasiz_motor_surucu"
 				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/63db538b-b2f6-4b0a-9274-19c5cfe64b94"
 					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 104.14 110.49 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "32e0085e-055b-48e5-9557-8a6a3ed8f4f5")
-		(property "Reference" "R34"
-			(at 106.68 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0ohm"
-			(at 104.14 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
-			(at 104.14 112.268 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 104.14 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8e5f61bb-ce37-4707-ab75-069b2d1f5c06")
-		)
-		(pin "1"
-			(uuid "625eafc7-e773-4606-aa27-41c246c246f2")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9/63db538b-b2f6-4b0a-9274-19c5cfe64b94"
-					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -1826,7 +1713,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4,7K"
+		(property "Value" "2.2k"
 			(at 133.35 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
