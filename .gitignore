@@ -1,0 +1,6 @@
+# KiCad kilit ve gecici dosyalar
+*.lck
+~*.lck
+_autosave-*
+*-backups/
+fp-info-cache
