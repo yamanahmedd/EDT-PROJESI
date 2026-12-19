@@ -930,6 +930,46 @@
 		)
 		(uuid "fe558909-68b8-40c9-80ca-3eb25a4eda56")
 	)
+	(label "MCU_PWM_ILERI"
+		(at 38.1 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f0d9951-0ded-464a-a387-419dc57c8247")
+	)
+	(label "MCU_GERI_AKTIF"
+		(at 25.4 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d89df0a-6577-4e53-a1bd-41b9070319c7")
+	)
+	(label "MCU_PWM_ILERI"
+		(at 38.1 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7519b440-9f1d-416c-ba0f-d6c9b9356c72")
+	)
+	(label "MCU_GERI_AKTIF"
+		(at 25.4 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e42021f6-1464-4fc3-aee0-af286623a51b")
+	)
 	(global_label "vcc"
 		(shape input)
 		(at 144.78 62.23 90)
@@ -1802,6 +1842,170 @@
 	)
 	(symbol
 		(lib_id "0_Personal:R")
+		(at 38.1 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b47fa0c2-5fb0-4502-af3b-95681f8ffae6")
+		(property "Reference" "JP2"
+			(at 39.88 227.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RC2512JK-070RL"
+			(at 39.88 229.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EDT_kopru:Kopru_0R_2512"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0R kopru (tek kat atlama) 2512"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e88864c4-3dca-4fb7-bee8-f54ee8b5389d")
+		)
+		(pin "2"
+			(uuid "0d0f47c7-3c03-4c2d-98f5-f89ba377d8ab")
+		)
+		(instances
+			(project "Yaman_Dc_fircasiz_motor_surucu"
+				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Personal:R")
+		(at 25.4 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b54b0499-46ad-4b3f-8170-9d0629f8fa19")
+		(property "Reference" "JP1"
+			(at 27.18 227.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RC2512JK-070RL"
+			(at 27.18 229.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EDT_kopru:Kopru_0R_2512"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0R kopru (tek kat atlama) 2512"
+			(at 25.4 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25966dcb-c22c-4cc3-85d5-26ac6e4555e5")
+		)
+		(pin "2"
+			(uuid "0b54358a-0976-4ae7-b542-0cf3958c5af2")
+		)
+		(instances
+			(project "Yaman_Dc_fircasiz_motor_surucu"
+				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Personal:R")
 		(at 186.69 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -2256,209 +2460,5 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 25.4 228.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b54b0499-46ad-4b3f-8170-9d0629f8fa19")
-		(property "Reference" "JP1"
-			(at 27.18 227.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RC2512JK-070RL"
-			(at 27.18 229.79999999999998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "EDT_kopru:Kopru_0R_2512"
-			(at 25.4 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0R kopru (tek kat atlama) 2512"
-			(at 25.4 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25966dcb-c22c-4cc3-85d5-26ac6e4555e5")
-		)
-		(pin "2"
-			(uuid "0b54358a-0976-4ae7-b542-0cf3958c5af2")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9"
-					(reference "JP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "MCU_GERI_AKTIF"
-		(at 25.4 224.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e42021f6-1464-4fc3-aee0-af286623a51b")
-	)
-	(label "MCU_GERI_AKTIF"
-		(at 25.4 232.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d89df0a-6577-4e53-a1bd-41b9070319c7")
-	)
-	(symbol
-		(lib_id "0_Personal:R")
-		(at 38.1 228.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b47fa0c2-5fb0-4502-af3b-95681f8ffae6")
-		(property "Reference" "JP2"
-			(at 39.88 227.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RC2512JK-070RL"
-			(at 39.88 229.79999999999998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "EDT_kopru:Kopru_0R_2512"
-			(at 38.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0R kopru (tek kat atlama) 2512"
-			(at 38.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e88864c4-3dca-4fb7-bee8-f54ee8b5389d")
-		)
-		(pin "2"
-			(uuid "0d0f47c7-3c03-4c2d-98f5-f89ba377d8ab")
-		)
-		(instances
-			(project "Yaman_Dc_fircasiz_motor_surucu"
-				(path "/218cbfe2-2127-40af-b54d-3d0a9918f784/36b44fcd-2dd9-4317-8e2b-a8e3654422a9"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "MCU_PWM_ILERI"
-		(at 38.1 224.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7519b440-9f1d-416c-ba0f-d6c9b9356c72")
-	)
-	(label "MCU_PWM_ILERI"
-		(at 38.1 232.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0f0d9951-0ded-464a-a387-419dc57c8247")
 	)
 )

@@ -1175,6 +1175,26 @@
 		)
 		(uuid "ed243c02-ef64-453c-8191-4a3df7368c09")
 	)
+	(label "Q2_B"
+		(at 123.19 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10cb4ed4-086c-4fad-b587-1453cf3e85e6")
+	)
+	(label "D5_A"
+		(at 142.24 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df3485b3-b761-4706-b2d9-3bc99993c1b6")
+	)
 	(global_label "vcc"
 		(shape input)
 		(at 130.81 77.47 90)
@@ -1819,25 +1839,5 @@
 				)
 			)
 		)
-	)
-	(label "Q2_B"
-		(at 123.19 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "10cb4ed4-086c-4fad-b587-1453cf3e85e6")
-	)
-	(label "D5_A"
-		(at 142.24 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "df3485b3-b761-4706-b2d9-3bc99993c1b6")
 	)
 )

@@ -1182,6 +1182,16 @@
 		)
 		(uuid "fe9b203a-448f-4275-af90-7585daee3a19")
 	)
+	(label "D6_A"
+		(at 149.86 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf1c3a8e-e0bf-43c4-bcd0-fefbfa8cc0d8")
+	)
 	(global_label "vcc"
 		(shape input)
 		(at 149.86 90.17 90)
@@ -1829,15 +1839,5 @@
 				)
 			)
 		)
-	)
-	(label "D6_A"
-		(at 149.86 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf1c3a8e-e0bf-43c4-bcd0-fefbfa8cc0d8")
 	)
 )
